@@ -1,3 +1,5 @@
+
+
 ## What is K-Factor?
 K-Factor used in [ELO rating system](https://en.wikipedia.org/wiki/Elo_rating_system). 
 Default value of K-Factor is 20 for rating below 2400 and 10 otherwise.
@@ -32,3 +34,27 @@ F means forfeit.
 - 1F-0 means that white considered to be a winner, for example, if black was late to the game. 
 - 0F-0F is the same, but for both. The game did not happen, or the players failed to report the result to the judge, or there was no game for some other reason.
 
+## Why the same player have a BYE twice in a tournament?
+This happens sometime, but I could not change [pairing engine](http://www.rrweb.org/javafo/JaVaFo.htm). It's external and too complex. This engine is also used in other applications. E.g. vegachess. I suppose that some rules become more important than double bye.  May be I will implement algorithm to avoid this.
+
+## What's the best round count?
+here is a dependency of round number and player count (left column).
+
+Player count | Round count | Game count
+-- | -- | --
+7—8 | 5 | 20
+9—16 | 6 | 40
+17—32 | 7 | 80
+33—64 | 8 | 160
+65—128 | 9 | 320
+129—256 | 10 | 640
+257—512 | 11 | 1280
+513—1024 | 12 | 2560
+1025—2048 | 13 | 5120
+2049—4096 | 14 | 10240
+4097—8192 | 15 | 20480
+
+## Is it possible to add pairs manually?
+Switch on "Allow Dangerous Changes" on the settings page. This allows to edit any round and to add pairs.
+
+## Can
