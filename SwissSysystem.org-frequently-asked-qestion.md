@@ -1,4 +1,4 @@
-
+FAQ for https://swisssysystem.org 
 
 ## What is K-Factor?
 K-Factor used in [ELO rating system](https://en.wikipedia.org/wiki/Elo_rating_system). 
@@ -57,4 +57,5 @@ Player count | Round count | Game count
 ## Is it possible to add pairs manually?
 Switch on "Allow Dangerous Changes" on the settings page. This allows to edit any round and to add pairs.
 
-## Can
+## How to add players from external source?
+Use button "Create Players By List" at players list. Place player names at separate lines. Use comma and number at the end of line to fill rating value.
