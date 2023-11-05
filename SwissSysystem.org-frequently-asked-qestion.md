@@ -37,8 +37,7 @@ F means forfeit.
 ## Why the same player have a BYE twice in a tournament?
 This happens sometime, but I could not change [pairing engine](http://www.rrweb.org/javafo/JaVaFo.htm). It's external and too complex. This engine is also used in other applications. E.g. vegachess. I suppose that some rules become more important than double bye.  May be I will implement algorithm to avoid this.
 
-## What's the best round count?
-here is a dependency of round number and player count (left column).
+## What's the best round count for swiss system?
 
 Player count | Round count | Game count
 -- | -- | --
