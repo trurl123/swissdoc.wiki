@@ -58,3 +58,6 @@ Switch on "Allow Dangerous Changes" on the settings page. This allows to edit an
 
 ## How to add players from external source?
 Use button "Create Players By List" at players list. Place player names at separate lines. Use comma and number at the end of line to fill in rating value.
+
+## What's the maximum player count?
+500 for swiss system and 20 for round robin.
