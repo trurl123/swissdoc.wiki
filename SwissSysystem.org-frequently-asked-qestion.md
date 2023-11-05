@@ -57,4 +57,4 @@ Player count | Round count | Game count
 Switch on "Allow Dangerous Changes" on the settings page. This allows to edit any round and to add pairs.
 
 ## How to add players from external source?
-Use button "Create Players By List" at players list. Place player names at separate lines. Use comma and number at the end of line to fill rating value.
+Use button "Create Players By List" at players list. Place player names at separate lines. Use comma and number at the end of line to fill in rating value.
