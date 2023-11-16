@@ -22,7 +22,8 @@ DE calculated for each group of players with the same points value. If somebody 
 1. DE
 2. Buc1
 3. BucT
-You can change priority by yourself.
+
+Also you can change the priority by yourself.
 
 ## The meaning of values at the standings page 
 - BYE - player did not played
