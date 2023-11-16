@@ -27,7 +27,7 @@ Also you can change the priority by yourself.
 
 ## The meaning of values at the standings page 
 - BYE - player did not played
-- +b16 - First symbol is a game result, B-color, 16-number of opponent
+- +b16 - First symbol is a game result, B-color, 16-number of the opponent
   - Game results: winning: +, defeat: -, draw: =
   - Colors: W-white, B-black
 
