@@ -18,10 +18,11 @@ DE = direct encounter. Calculated if two players have the same points and meets 
 **Calculation algorithm**
 DE calculated for each group of players with the same points value. If somebody was not played with everybody in a group then direct encounter is not calculated. DE is a sum of the player points of games with other players in a group.
 
-## What's the priority of the tie-breaking
+## What's the default priority of the tie-breaking for swiss system?
 1. DE
 2. Buc1
 3. BucT
+You can change priority by yourself.
 
 ## The meaning of values at the standings page 
 - BYE - player did not played
