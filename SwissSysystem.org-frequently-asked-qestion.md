@@ -1,4 +1,4 @@
-FAQ for https://swisssysystem.org 
+FAQ for https://swisssystem.org 
 
 ## What is K-Factor?
 K-Factor used in [ELO rating system](https://en.wikipedia.org/wiki/Elo_rating_system). 
