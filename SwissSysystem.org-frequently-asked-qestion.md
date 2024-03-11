@@ -63,3 +63,10 @@ Use button "Create Players By List" at players list. Place player names at separ
 
 ## What's the maximum player count?
 500 for swiss system and 20 for round robin.
+
+## How to allow players to join tournament by themselves?
+- Turn option "Allow Players To Join" on at the settings page.
+- Player should register as a user at the site.
+- Tournament should not be started. 
+- User should click "Join" button at the upper right corner at the tournament.
+
