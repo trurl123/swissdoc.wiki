@@ -1,1 +1,3 @@
-Welcome to the swissdoc wiki!
+[Frequently asked questions](https://github.com/trurl123/swissdoc/wiki/SwissSysystem.org-frequently-asked-qestion)
+
+
