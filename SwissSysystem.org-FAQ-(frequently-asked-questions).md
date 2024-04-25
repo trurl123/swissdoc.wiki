@@ -37,7 +37,7 @@ F means forfeit.
 - 0F-0F is the same, but for both. The game did not happen, or the players failed to report the result to the judge, or there was no game for some other reason.
 
 ## Why the same player have a BYE twice in a tournament?
-This happens sometime, but I could not change [pairing engine](http://www.rrweb.org/javafo/JaVaFo.htm). It's external and too complex. This engine is also used in other applications. E.g. vegachess. I suppose that some rules become more important than double bye.  May be I will implement algorithm to avoid this.
+This happens sometime, but I could not change [pairing engine](http://www.rrweb.org/javafo/JaVaFo.htm). It's external and too complex. This engine is also used in other applications. E.g. vegachess. I suppose that some rules become more important than double bye. Now there is an option to avoid this.
 
 ## What's the best round count for swiss system?
 
