@@ -75,3 +75,6 @@ Use button "Create Players By List" at players list. Place player names at separ
 - Player should register as a user at the site.
 - User email should be equal to player email that registered at the tournament.
 - The user is allowed to change only the games he participated in.
+
+## How to exclude a player from pairing?
+Set disabled option for the player.
