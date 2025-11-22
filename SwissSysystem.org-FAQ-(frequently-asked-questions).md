@@ -78,3 +78,15 @@ Use button "Create Players By List" at players list. Place player names at separ
 
 ## How to exclude a player from the pairing?
 Set the disabled option for the player.
+
+## There is a limitation for player count. How to get more?
+Here is pricing plans. https://swisssystem.org/pricing
+You can buy pricing plan to allow more players.
+
+## What to do if the payment is impossible due to some reasons?
+You can use cryptocurrency for the payment.
+Buy TONs. You can use [a wallet bot](https://t.me/wallet) or [a tonkeeper](https://tonkeeper.com/)
+Send TONs to the TON address UQBmIjZoFZG79FUl8f5V8kvdi3BCjfHV79F8tXpiIJE26w_q
+Write a message with the required information: email used on the site, price plan and period. Use [Telegram](https://t.me/trurl123) or [email](mailto:swiss.system@yandex.ru?subject=payment)
+Payment will be confirmed.
+If you are in a hurry, you can ask to register the payment in advance before sending the TONs.
