@@ -90,3 +90,6 @@ Send TONs to the TON address UQBmIjZoFZG79FUl8f5V8kvdi3BCjfHV79F8tXpiIJE26w_q
 Write a message with the required information: email used on the site, price plan and period. Use [Telegram](https://t.me/trurl123) or [email](mailto:swiss.system@yandex.ru?subject=payment)
 Payment will be confirmed.
 If you are in a hurry, you can ask to register the payment in advance before sending the TONs.
+
+## There is an error while generation next round. What to do?
+The tournament has a small number of players. If there are fewer than ten participants, it is advisable to use a round-robin format. 
